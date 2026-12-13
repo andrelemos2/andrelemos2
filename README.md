@@ -4,7 +4,7 @@ Tech Lead no Itaú Unibanco, com mais de 15 anos construindo sistemas distribuí
 
 ## Projeto em destaque
 
-**[Fábrica de Agentes](https://github.com/andrelemos2/fabrica-de-agentes)**: 17 papéis e 8 rituais de agentes de IA para times de produto e engenharia. Funciona no Claude Code, Codex, Cursor, Copilot, Antigravity e Devin. É código aberto e feito para ser construído em conjunto: abra uma issue, proponha um papel ou mande um PR. Se curtir o projeto, deixe uma estrela no GitHub. Site: [fabrica.andrelemos.io](https://fabrica.andrelemos.io)
+**[Estúdio de Software](https://github.com/andrelemos2/estudio-de-software)**: Software sob medida, com rigor de estúdio: um elenco de 17 especialistas em produto e engenharia, feito de agentes de IA, com 8 rituais de trabalho (Neo executa de ponta a ponta e Ego revisa cada entrega antes de chegar a você). Código aberto e feito para ser construído em conjunto. Funciona no Claude Code, Codex, Cursor, Copilot, Antigravity e Devin. Abra uma issue, proponha um papel ou mande um PR. Se curtir o projeto, deixe uma estrela no GitHub. Site: [estudio.andrelemos.io](https://estudio.andrelemos.io)
 
 ## O que escrevo
 
