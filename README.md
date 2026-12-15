@@ -1,6 +1,6 @@
 # Olá, eu sou o André Lemos 👋
 
-Tech Lead no Itaú Unibanco, com mais de 15 anos construindo sistemas distribuídos e financeiros em escala com Java, AWS, Observabilidade e GenAI. Moro em São José dos Campos e meu próximo passo é Staff Engineer.
+Tech Lead em um grande banco, com mais de 15 anos construindo sistemas distribuídos e financeiros em escala com Java, AWS, Observabilidade e GenAI. Moro em São José dos Campos e meu próximo passo é Staff Engineer.
 
 ## Projeto em destaque
 
